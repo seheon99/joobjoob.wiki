@@ -1,1 +1,3 @@
-Welcome to the joobjoob wiki!
+# 줍줍
+
+**알고싶은 소식만 빠르게 찾아내는 편집실**
